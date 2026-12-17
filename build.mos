@@ -1,0 +1,4 @@
+loadFile("CzechChristmas.mo"); getErrorString();
+checkModel(CzechChristmas.ChristmasEve); getErrorString();
+setCommandLineOptions("--fmiFlags=s:cvode"); 
+buildModelFMU(CzechChristmas.ChristmasEve, version="2.0", fmuType="cs", fileNamePrefix="CzechChristmasEve"); getErrorString();
